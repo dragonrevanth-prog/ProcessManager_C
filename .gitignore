@@ -1,0 +1,17 @@
+# Compiled object files and binaries
+ProcessManager_C/obj/
+ProcessManager_C/bin/
+ProcessManager_C/pm_presentation
+*.o
+*.obj
+*.exe
+*.out
+*.pdb
+*.ilk
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+GitHub_Upload/
